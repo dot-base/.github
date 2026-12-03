@@ -4,16 +4,15 @@ This closes <Linear URL>.
 
 # Description 📖
 
-Provide a description of the changes. Also include motivation and context of the changes.
+Summarize what changes and why in a few short bullet points. Write it for a reviewer who has not read the ticket. Leave out file lists and implementation details: the diff shows them.
 
 ## Is there something controversial? 🚨
 
-Take some time to explain your choices.
-This can also include further thoughts, ideas and improvements.
+List only the decisions a reviewer could disagree with, one short bullet each. Write "Nothing" if there are none.
 
 # How to Test? 🧪
 
-Provide a list of instructions how to test the changes of this PR.
+List the steps a reviewer follows to check the change.
 
 # Breaking Changes ⚡️
 
