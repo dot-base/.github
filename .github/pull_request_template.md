@@ -2,18 +2,19 @@
 
 This closes <Linear URL>.
 
+Plan: <planning doc, if there is one>
+
 # Description 📖
 
-Provide a description of the changes. Also include motivation and context of the changes.
+Describe briefly what changes and why. The diff shows the details.
 
 ## Is there something controversial? 🚨
 
-Take some time to explain your choices.
-This can also include further thoughts, ideas and improvements.
+Only decisions a reviewer could disagree with, and where the code differs from the plan. Write "Nothing" if there are none.
 
-# How to Test? 🧪
+# How was it tested? 🧪
 
-Provide a list of instructions how to test the changes of this PR.
+Describe how you checked the change, for example tests or a manual test.
 
 # Breaking Changes ⚡️
 
