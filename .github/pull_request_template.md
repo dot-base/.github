@@ -6,22 +6,15 @@ Plan: <planning doc, if there is one>
 
 # Description 📖
 
-Summarize what changes and why in a few short bullet points. Write it for a reviewer who has not read the ticket. Leave out file lists and implementation details: the diff shows them.
+Describe briefly what changes and why. The diff shows the details.
 
 ## Is there something controversial? 🚨
 
-List only the decisions a reviewer could disagree with, and where the code differs from the plan. One short bullet each. Write "Nothing" if there are none.
+Only decisions a reviewer could disagree with, and where the code differs from the plan. Write "Nothing" if there are none.
 
 # How to Test? 🧪
 
-List how you checked the change: tests, Copilot review, manual test (optional for backend-only changes).
-
-<details>
-<summary>Details for developers and agents</summary>
-
-Optional: context, design decisions, rejected options and other details. The part above must make sense without them. Delete this block if there is nothing to add.
-
-</details>
+Describe how you checked the change, for example tests or a manual test.
 
 # Breaking Changes ⚡️
 
