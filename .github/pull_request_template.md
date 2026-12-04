@@ -12,7 +12,7 @@ Describe briefly what changes and why. The diff shows the details.
 
 Only decisions a reviewer could disagree with, and where the code differs from the plan. Write "Nothing" if there are none.
 
-# How to Test? 🧪
+# How was it tested? 🧪
 
 Describe how you checked the change, for example tests or a manual test.
 
